@@ -8,9 +8,9 @@
 // ----- Pin motor {EN, IN1, IN2} intinya pin motor driver ke  esp 
 struct Motor { uint8_t en, in1, in2; };
 const Motor motors[3] = {
-  {25, 26, 27},   // A
-  {19, 16, 17},   // B
-  {18, 13, 23},   // C 
+ {13, 18, 23},   // Motor A (atau C)
+  {16, 17, 19},   // Motor B
+  {25, 26, 27},   // Motor C (atau A)
 };
 
 const int   MAX_SPEED = 200;    // batas PWM (0-255)
