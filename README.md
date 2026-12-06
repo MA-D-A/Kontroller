@@ -70,10 +70,10 @@ python3 laptop_bridge.py [PORT]
 |--------------|-----------:|------------|
 | Motor A PWM  | 32 | ENA |
 | Motor A Dir1 | 33 | IN1 |
-| Motor A Dir2 | 18 | IN2 |
-| Motor B PWM  | 19 | ENB |
-| Motor B Dir1 | 23 | IN3 |
-| Motor B Dir2 | 17 | IN4 |
+| Motor A Dir2 | 14 | IN2 |
+| Motor B PWM  | 18| ENB |
+| Motor B Dir1 | 19 | IN3 |
+| Motor B Dir2 | 23 | IN4 |
 | Motor C PWM  | 25 | ENC |
 | Motor C Dir1 | 26 | IN5 |
 | Motor C Dir2 | 27 | IN6 |
