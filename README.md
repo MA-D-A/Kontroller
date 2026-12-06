@@ -74,9 +74,9 @@ python3 laptop_bridge.py [PORT]
 | Motor B PWM  | 19 | ENB |
 | Motor B Dir1 | 16 | IN3 |
 | Motor B Dir2 | 17 | IN4 |
-| Motor C PWM  | 18 | ENC |
-| Motor C Dir1 | 13 | IN5 |
-| Motor C Dir2 | 23 | IN6 |
+| Motor C PWM  | 25 | ENC |
+| Motor C Dir1 | 26 | IN5 |
+| Motor C Dir2 | 27 | IN6 |
 
 - Motor A & B: differential drive. Motor C: omni wheel.
 - PWM: 1 kHz, resolusi 8-bit (0–255).
