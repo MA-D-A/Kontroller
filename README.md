@@ -68,7 +68,7 @@ python3 laptop_bridge.py [PORT]
 
 | Fungsi       | GPIO ESP32 | Pin Driver |
 |--------------|-----------:|------------|
-| Motor A PWM  | 14 | ENA |
+| Motor A PWM  | 25 | ENA |
 | Motor A Dir1 | 26 | IN1 |
 | Motor A Dir2 | 27 | IN2 |
 | Motor B PWM  | 25 | ENB |
